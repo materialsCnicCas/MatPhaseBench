@@ -14,6 +14,7 @@ MatPhaseBench/
 ├── BERTScore_model/
 │   └── README.md
 ├── dataset/
+│   ├── SemQS_guidelines.md
 │   └── MatPhaseBench-SemDesc/
 │       ├── fewshot_images/
 │       │   ├── few_shot_1.jpg
@@ -135,7 +136,9 @@ python src/task_evaluation/SemDesc_task_evaluation.py \
   --output "/path/to/sample_details.json"
 ```
 
-`llm_as_judge` applies the nine SemQS scoring dimensions in `prompts/semantic_quality_score.yaml` across Semantic Completeness, Information Consistency, and Visual Content Alignment. The five entries in `DIMENSION_LABELS` are dataset semantic labels used for dimension-level aggregation.
+Domain experts used the [Semantic Quality Score (SemQS) annotation guidelines](dataset/SemQS_guidelines.md) to score model-generated phase diagram descriptions during manual annotation. The guidelines describe the nine scoring dimensions, the 0-to-2 scoring scale, and examples of when to deduct points.
+
+For automated evaluation, `llm_as_judge` applies the nine SemQS scoring dimensions in `prompts/semantic_quality_score.yaml` across Semantic Completeness, Information Consistency, and Visual Content Alignment. The five entries in `DIMENSION_LABELS` are dataset semantic labels used for dimension-level aggregation.
 
 To resume an interrupted judge run, rerun with the same prediction files and output path so the evaluator can read the existing `.partial.json` checkpoint. To score failed or skipped samples again after a run has produced a metrics file, set `LLM_REPROCESS_FAILED=true` and point `LLM_REPROCESS_FAILED_FROM` at that file. Keep the previous detailed `.prompt_records.json` file at the configured judge detail output path.
 
