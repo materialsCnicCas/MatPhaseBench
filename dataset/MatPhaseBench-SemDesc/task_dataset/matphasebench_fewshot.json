@@ -1,0 +1,54 @@
+[
+  {
+    "sample_id": 1,
+    "img_path": "fewshot_images/few_shot_1.jpg",
+    "literature_doi": "10.1007/BF02880527",
+    "sample_title": "Fig. 4 Pb-Sb-Sn Liquidus Surface of Pb-Rich Corner",
+    "associative_matching_result": {
+      "two_stage_llm_integration": "The partial ternary system (Sb)-SbSn-(Pb) is known to contain a ternary eutectic E. The eutectic temperature and composition accepted are $240^{\\circ}\\mathrm{C}$ and 12 wt.% Sb and 4.0 wt.% Sn. The diagram of the liquidus surface at the Pb-rich corner reported in figure. Considering the internal boundaries of these areas, monovariant curves $\\mathbf{e}_1\\mathbf{E}$ and $\\mathbf{e}_2\\mathbf{E}$ represent the eutectic separations of (Pb) and (Sb) and of (Pb) and SbSn(LT), respectively. Along $\\mathfrak{p}_1\\mathbf{U}_1$, the peritectic reaction, $(\\mathrm{Sb}) + \\mathrm{L} \\rightleftharpoons \\mathrm{SbSn}(\\mathrm{HT})$, occurs; along $\\mathfrak{p}_2\\mathbf{U}_1$, the peritectic reaction, $\\mathrm{L} + \\mathrm{SbSn}(\\mathrm{HT}) \\rightleftharpoons \\mathrm{SbSn}(\\mathrm{LT})$, occurs; along $\\mathrm{U}_1\\mathbf{E}$, the eutectic separation of (Sb) and SbSn(LT) occurs; along $\\mathfrak{p}_3\\mathbf{U}_2$, the peritectic reaction, SbSn(LT) + $\\mathrm{L} \\rightleftharpoons (\\mathrm{Sn})$, occurs. Eutectic separations of (Pb) and SbSn(LT) and of (Pb) and (Sn) occur, respectively, along the monovariant curves $\\mathbf{e}_2\\mathbf{U}_2$ and $\\mathbf{U}_2\\mathbf{e}_3$. From $\\mathrm{U}_1$, the liquid separates into $(\\mathrm{Sb}) + \\mathrm{SbSn(LT)}$, until solidification ends at the ternary eutectic point $\\mathbf{E}$."
+    },
+    "dimension_multi_classification": {
+      "labels": [
+        "materials_system",
+        "diagram_type",
+        "diagram_completeness",
+        "phase_regions_boundaries",
+        "invariant_reactions"
+      ]
+    }
+  },
+  {
+    "sample_id": 2,
+    "img_path": "fewshot_images/few_shot_2.jpg",
+    "literature_doi": "10.1361/105497101770339148",
+    "sample_title": "Fig. 5 A partial isopleth at the Ti corner of the Fe-Ni-Ti system along a line of constant Ni:Fe atom ratio of 1:1 [1994Ali]",
+    "associative_matching_result": {
+      "two_stage_llm_integration": "The new ternary results at Ti > 50 at.% are from relevant research. Research arc melted Fe-Ti, Ni-Ti, and Fe-Ni-Ti alloys containing >50 at.% Ti under an inert environment. N-00 grade electrolytic Ni, Armco Fe, and iodide Ti were used. The FeNi-Ti alloys were prepared with varying Ti compositions along three different Ni:Fe atom ratios: 1:3, 1:1, and 3:1. The alloys in the as-cast as well as in the annealed states (800°C/100h and then 600°C/100h) were characterized through microstructural analyses, x-ray diffraction and thermal analyses. Three partial isopleths were established along the three lines of constant Ni:Fe ratio. The isopleth with Ni:Fe = 1:1 shows at the higher temperatures, three-phase equilibrium of L + βTi + (Fe,Ni)Ti (β1). The (Fe, Ni) Ti (β1) phase is the solid solution of FeTi and NiTi in each other. Since, in the >50 at.% Ti region, the L + βTi + β1, three-phase equilibrium originates from the eutectic reaction e4 in the Fe-Ti binary systems, the present results suggest that the three-phase equilibrium from the Fe-Ti binary advances toward the Ni-Ti binary as the Ti content of alloys increases. At the lower temperatures (<800°C), the phase equilibria in the three isopleths seem incomplete. The significant data at the lower temperatures are the presence of a four-phase reaction U4: βTi + δ ↔ αTi + β1 at 650°C. The boundaries of the two- or three-phase regions, given by dashed lines, possibly indicate what is to be expected but should be considered tentative."
+    },
+    "dimension_multi_classification": {
+      "labels": [
+        "materials_system",
+        "diagram_type",
+        "diagram_completeness",
+        "phase_regions_boundaries",
+        "invariant_reactions"
+      ]
+    }
+  },
+  {
+    "sample_id": 3,
+    "img_path": "fewshot_images/few_shot_3.jpg",
+    "literature_doi": "10.1007/BF02873409",
+    "sample_title": "Fig.4 Solubility of Nb in  $\\alpha$  Zr",
+    "associative_matching_result": {
+      "two_stage_llm_integration": "Solubility of Nb in $\\alpha$ Zr. Wide discrepancies exist regarding the solubility of Nb in $\\alpha$ Zr. The experimental data of relevant research are considered here to be the most reliable. Thus, the solubility of Nb in $\\alpha$ Zr is evaluated at 0.6 at.% Nb in the temperature range of the monotectoid reaction. The temperature accepted for the $\\alpha/\\beta$ transition in pure Zr is $863^{\\circ}\\mathrm{C}$. The solubility of Nb in $\\alpha\\text{Zr}$ is essentially that suggested by research. The numerical values adopted here are given in the section \"Numerical Values for Phase Boundaries\". Research reported the $\\alpha/(\\alpha + \\beta)$ boundary at too high Nb contents; this could be due to the lack of true equilibrium when resistivity data were obtained with rising temperature. The composition of $(\\alpha$ Zr) at the monotectoid reaction is taken to be 0.6 at.% Nb."
+    },
+    "dimension_multi_classification": {
+      "labels": [
+        "materials_system",
+        "phase_regions_boundaries",
+        "invariant_reactions"
+      ]
+    }
+  }
+]

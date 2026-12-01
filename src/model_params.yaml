@@ -1,0 +1,79 @@
+- model: claude-opus-4-8
+  backend: jiekou
+  enable_thinking: medium
+  # Fixed sampling values are undisclosed.
+  temperature: null
+  top_p: null
+
+- model: gpt-5.5
+  backend: jiekou
+  enable_thinking: medium
+  # Fixed sampling defaults.
+  temperature: 1.0
+  top_p: 1.0
+
+- model: gemini-3.1-pro-preview
+  backend: jiekou
+  enable_thinking: medium
+  temperature: 0.0
+  top_p: 0.8
+
+- model: gemini-3.1-flash-lite
+  backend: jiekou
+  enable_thinking: medium
+  temperature: 0.0
+  top_p: 0.8
+
+- model: meta-llama/llama-4-maverick-17b-128e-instruct-fp8
+  backend: jiekou
+  enable_thinking: false
+  temperature: 0.0
+  top_p: 0.8
+
+- model: meta-llama/llama-4-scout-17b-16e-instruct
+  backend: jiekou
+  enable_thinking: false
+  temperature: 0.0
+  top_p: 0.8
+
+- model: qwen3.6-plus
+  backend: dashscope
+  enable_thinking: true
+  temperature: 0.0
+  top_p: 0.8
+
+- model: qwen3.6-flash
+  backend: dashscope
+  enable_thinking: true
+  temperature: 0.0
+  top_p: 0.8
+
+- model: qwen3.6-27b
+  backend: dashscope
+  enable_thinking: true
+  temperature: 0.0
+  top_p: 0.8
+
+- model: qwen3.6-35b-a3b
+  backend: dashscope
+  enable_thinking: true
+  temperature: 0.0
+  top_p: 0.8
+
+- model: glm-5v-turbo
+  backend: zhipu
+  enable_thinking: true
+  temperature: 0.0
+  top_p: 0.8
+
+- model: glm-4.6v
+  backend: zhipu
+  enable_thinking: true
+  temperature: 0.0
+  top_p: 0.8
+
+- model: glm-4.6v-flash
+  backend: zhipu
+  enable_thinking: true
+  temperature: 0.0
+  top_p: 0.8
